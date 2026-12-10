@@ -1,0 +1,66 @@
+graph LR
+    subgraph Aktor Eksternal
+        G["fa:fa-user Guest"]
+        P["fa:fa-user-check Pengunjung"]
+        M["fa:fa-music Musisi"]
+        A["fa:fa-shield-alt Admin Kurator"]
+    end
+
+    subgraph SVARA Platform Boundary
+        UC01((UC-01 Registrasi Akun))
+        UC02((UC-02 Login Sistem))
+        UC03((UC-03 Logout Sistem))
+        UC04((UC-04 Menjelajahi Musik))
+        UC05((UC-05 Mendengarkan Musik))
+        UC06((UC-06 Memberi Rating))
+        UC07((UC-07 Memberi Komentar))
+        UC08((UC-08 Mengelola Profil))
+        UC09((UC-09 Mengunggah Karya Lagu))
+        UC10((UC-10 Mengajukan Lisensi))
+        UC11((UC-11 Melihat Status Pengajuan))
+        UC12((UC-12 Mengajukan Revisi Karya))
+        UC13((UC-13 Mengunduh Bukti Persetujuan PDF))
+        UC14((UC-14 Memeriksa Antrean Kurasi))
+        UC15((UC-15 Memutuskan Kurasi Karya))
+        UC16((UC-16 Menerbitkan Sertifikat PDF))
+        UC17((UC-17 Mengelola Pengguna))
+        UC18((UC-18 Mengelola Transaksi Lisensi))
+        UC19((UC-19 Memoderasi Komentar))
+    end
+
+    G --- UC01
+    G --- UC02
+    G --- UC04
+    G --- UC05
+    G --- UC06
+    G --- UC07
+
+    P --- UC02
+    P --- UC03
+    P --- UC04
+    P --- UC05
+    P --- UC06
+    P --- UC07
+    P --- UC08
+
+    M --- UC02
+    M --- UC03
+    M --- UC04
+    M --- UC05
+    M --- UC08
+    M --- UC09
+    M --- UC11
+    M --- UC12
+    M --- UC13
+
+    A --- UC02
+    A --- UC03
+    A --- UC14
+    A --- UC15
+    A --- UC17
+    A --- UC18
+    A --- UC19
+
+    UC09 -.->|<<include>>| UC10
+    UC15 -.->|<<include>>| UC16
+    UC12 -.->|<<extend>>| UC11

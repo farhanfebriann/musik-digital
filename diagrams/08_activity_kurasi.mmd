@@ -1,0 +1,34 @@
+flowchart TD
+    subgraph Admin["Admin Kurator"]
+        A((Start)) --> B["Buka menu 'Antrean Kurasi' (/admin/songs/queue)"]
+        D["Pilih lagu & klik tombol 'Periksa & Kurasi'"]
+        F["Dengarkan audio, periksa kelayakan suara & deklarasi HAKI"]
+        G{"Tetapkan
+Keputusan Kurasi?"}
+        H1["Pilih tombol 'Setujui Karya & Terbitkan'"]
+        H2["Pilih tombol 'Tolak Karya' & wajib isi catatan revisi"]
+        I2["Kirim keputusan penolakan"]
+    end
+    
+    subgraph Sistem["Sistem SVARA (Server)"]
+        B --> C["Tampilkan daftar pengajuan berstatus 'pending_review'"]
+        C --> D
+        D --> E["Tampilkan ruang kerja kurator & putar audio via streaming"]
+        E --> F --> G
+        G -- Setujui --> H1
+        H1 --> J1["Perbarui status lagu menjadi 'published'"]
+        J1 --> K1["Perbarui status transaksi lisensi menjadi 'approved'"]
+        K1 --> L1["Bangun sertifikat PDF via DomPDF (CERT-YYYYMMDD-XXXXX)"]
+        L1 --> M1["Simpan PDF ke storage & catat path di basis data"]
+        M1 --> N1["Tayangkan karya secara otomatis ke katalog publik"]
+        N1 --> P1(((End)))
+        
+        G -- Tolak --> H2 --> I2
+        I2 --> J2{"Catatan Revisi
+Diisi?"}
+        J2 -- Tidak --> K2["Tampilkan alert wajib isi alasan penolakan"] --> H2
+        J2 -- Ya --> L2["Perbarui status lagu menjadi 'rejected'"]
+        L2 --> M2["Catat ulasan penolakan ke tabel song_reviews"]
+        M2 --> N2["Kirim status revisi ke dashboard musisi pengaju"]
+        N2 --> P2(((End)))
+    end

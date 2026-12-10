@@ -1,0 +1,18 @@
+flowchart TD
+    subgraph Musisi["Musisi Terautentikasi"]
+        A((Start)) --> B["Buka menu 'Bukti Publikasi (PDF)' di studio"]
+        D["Pilih sertifikat lagu & klik 'Unduh Bukti PDF'"]
+        H["Berkas sertifikat resmi PDF tersimpan di perangkat lokal"]
+    end
+    
+    subgraph Sistem["Sistem SVARA (Server)"]
+        B --> C["Ambil data lisensi berstatus 'approved' milik musisi"]
+        C --> D
+        D --> E{"Periksa Keberadaan
+Berkas PDF di Storage?"}
+        E -- Berkas Tidak Ada --> F["Tampilkan pesan galat 'Berkas tidak ditemukan'"] --> G(((End)))
+        E -- Berkas Ada --> I["Baca berkas biner dari /storage/app/public/certificates/"]
+        I --> J["Kirim aliran biner dengan header Content-Type: application/pdf"]
+        J --> H
+        H --> K(((End)))
+    end

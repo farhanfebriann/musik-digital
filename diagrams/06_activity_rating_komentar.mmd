@@ -1,0 +1,21 @@
+flowchart TD
+    subgraph Pengguna["Pengguna (Pengunjung Terdaftar / Tamu)"]
+        A((Start)) --> B["Buka halaman rincian lagu (/songs/{slug})"]
+        C["Pilih skor rating bintang (1-5)"]
+        D["Tulis teks ulasan / komentar pada kolom diskusi"]
+        E["Klik tombol 'Kirim Ulasan'"]
+    end
+    
+    subgraph Sistem["Sistem SVARA (Server)"]
+        B --> C --> D --> E
+        E --> F{"Status Pengguna
+Terautentikasi?"}
+        F -- Ya --> G["Ambil user_id dari sesi aktif"]
+        F -- Tidak (Guest) --> H["Ambil session_id sebagai guest_identifier & nama samaran"]
+        G --> I["Simpan / mutakhirkan skor rating (updateOrCreate)"]
+        H --> I
+        I --> J["Hitung ulang nilai rata-rata rating (average_rating) di songs"]
+        J --> K["Sanitasi teks komentar (strip_tags) & simpan ke comments"]
+        K --> L["Muat ulang halaman & tampilkan ulasan terbaru dengan badge peran"]
+        L --> M(((End)))
+    end

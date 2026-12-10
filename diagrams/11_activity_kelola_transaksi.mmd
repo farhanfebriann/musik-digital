@@ -1,0 +1,17 @@
+flowchart TD
+    subgraph Admin["Admin Kurator"]
+        A((Start)) --> B["Buka menu 'Transaksi Lisensi' (/admin/transactions)"]
+        D["Cari nomor transaksi TRX atau filter status lisensi"]
+        F["Klik tombol 'Lihat Detail' pada transaksi yang dipilih"]
+        H["Periksa nomor sertifikat, waktu putusan, & data musisi"]
+    end
+    
+    subgraph Sistem["Sistem SVARA (Server)"]
+        B --> C["Query tabel license_transactions beserta relasi song, user, & certificate"]
+        C --> D
+        D --> E["Tampilkan tabel ringkasan transaksi lisensi global"]
+        E --> F
+        F --> G["Ambil rincian data transaksi & tautan dokumen sertifikat"]
+        G --> H
+        H --> I(((End)))
+    end

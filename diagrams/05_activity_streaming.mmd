@@ -1,0 +1,22 @@
+flowchart TD
+    subgraph Pengunjung["Pengguna (Guest / Terdaftar)"]
+        A((Start)) --> B["Akses halaman Beranda atau Eksplorasi Musik"]
+        D["Pilih kategori genre atau ketik judul pada search bar"]
+        F["Pilih kartu lagu & klik tombol 'Play'"]
+        J["Dengarkan musik, atur slider durasi / volume"]
+    end
+    
+    subgraph Sistem["Sistem SVARA (Server)"]
+        B --> C["Ambil & tampilkan katalog lagu status 'published'"]
+        C --> D
+        D --> E["Filter katalog secara dinamis sesuai kueri"]
+        E --> F
+        F --> G{"Status Lagu
+Published?"}
+        G -- Tidak --> H["Kirim respons 403 Forbidden"] --> I(((End)))
+        G -- Ya --> K["Inkrementasi plays_count (+1) di tabel songs"]
+        K --> L["Alirkan byte audio MP3 (HTTP 206 Partial Content)"]
+        L --> M["Aktifkan persistent bottom audio player di peramban"]
+        M --> J
+        J --> N(((End)))
+    end

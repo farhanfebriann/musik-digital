@@ -1,0 +1,101 @@
+erDiagram
+    USERS ||--o| MUSICIAN_PROFILES : "memiliki (1:0..1)"
+    USERS ||--o{ SONGS : "mengunggah (1:N)"
+    USERS ||--o{ RATINGS : "memberikan (1:N)"
+    USERS ||--o{ COMMENTS : "menulis (1:N)"
+    USERS ||--o{ LICENSE_TRANSACTIONS : "memeriksa_admin (1:N)"
+    
+    SONGS ||--|| LICENSE_TRANSACTIONS : "memiliki_lisensi (1:1)"
+    SONGS ||--o{ SONG_REVIEWS : "memiliki_riwayat_kurasi (1:N)"
+    SONGS ||--o{ RATINGS : "menerima_rating (1:N)"
+    SONGS ||--o{ COMMENTS : "memuat_komentar (1:N)"
+
+    USERS {
+        bigint id PK
+        string name
+        string username UK
+        string email UK
+        string password
+        enum role "pengunjung, musisi, admin"
+        string avatar
+        datetime created_at
+        datetime updated_at
+    }
+
+    MUSICIAN_PROFILES {
+        bigint id PK
+        bigint user_id FK
+        string stage_name
+        text bio
+        string location
+        datetime created_at
+        datetime updated_at
+    }
+
+    SONGS {
+        bigint id PK
+        bigint user_id FK
+        string title
+        string slug UK
+        string genre
+        int release_year
+        string duration
+        string audio_path
+        string cover_path
+        text description
+        text lyrics
+        enum status "pending_review, under_review, published, rejected"
+        int plays_count
+        decimal average_rating
+        datetime created_at
+        datetime updated_at
+    }
+
+    LICENSE_TRANSACTIONS {
+        bigint id PK
+        string transaction_number UK
+        bigint song_id FK
+        bigint user_id FK
+        bigint curator_id FK
+        string license_type
+        text copyright_claim
+        enum status "submitted, under_review, approved, rejected"
+        text admin_notes
+        string certificate_number UK
+        string certificate_pdf_path
+        datetime reviewed_at
+        datetime certificate_issued_at
+        datetime created_at
+        datetime updated_at
+    }
+
+    SONG_REVIEWS {
+        bigint id PK
+        bigint song_id FK
+        bigint curator_id FK
+        enum decision "approved, rejected, revision_required"
+        text review_notes
+        datetime created_at
+        datetime updated_at
+    }
+
+    RATINGS {
+        bigint id PK
+        bigint song_id FK
+        bigint user_id FK
+        string guest_identifier
+        tinyint rating "1-5"
+        datetime created_at
+        datetime updated_at
+    }
+
+    COMMENTS {
+        bigint id PK
+        bigint song_id FK
+        bigint user_id FK
+        string guest_name
+        text comment
+        boolean is_approved
+        datetime created_at
+        datetime updated_at
+    }

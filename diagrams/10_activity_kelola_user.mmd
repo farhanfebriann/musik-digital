@@ -1,0 +1,20 @@
+flowchart TD
+    subgraph Admin["Admin Kurator"]
+        A((Start)) --> B["Buka menu 'Pengguna & Musisi' (/admin/users)"]
+        D["Pilih filter peranan (Pengunjung / Musisi / Admin)"]
+        F["Pilih akun pengguna yang melanggar & klik 'Hapus Pengguna'"]
+        H["Konfirmasi dialog penghapusan akun"]
+    end
+    
+    subgraph Sistem["Sistem SVARA (Server)"]
+        B --> C["Ambil seluruh rekaman data dari tabel users"]
+        C --> D
+        D --> E["Sajikan data tabel pengguna terfilter"]
+        E --> F --> H
+        H --> I{"Apakah Akun
+Bertipe Admin?"}
+        I -- Ya --> J["Batalkan aksi & tampilkan pesan: 'Admin tidak dapat dihapus'"] --> K(((End)))
+        I -- Tidak --> L["Hapus rekaman user, profil, & relasi data terkait di basis data"]
+        L --> M["Tampilkan notifikasi sukses penghapusan akun"]
+        M --> N(((End)))
+    end

@@ -1,0 +1,25 @@
+flowchart TD
+    subgraph Pengguna["Pengguna (Pengunjung / Musisi / Admin)"]
+        A((Start)) --> B["Buka halaman /login"]
+        D["Masukkan alamat email & kata sandi"]
+        E["Klik tombol 'Masuk'"]
+        G["Menerima pesan: 'Email atau password salah'"]
+    end
+    
+    subgraph Sistem["Sistem SVARA (Server)"]
+        B --> C["Tampilkan form autentikasi email & sandi"]
+        C --> D --> E
+        E --> F{"Kredensial
+Cocok & Valid?"}
+        F -- Tidak --> G
+        G --> D
+        F -- Ya --> H["Regenerasi ID Sesi (Auth::login) & Reset Hit Counter"]
+        H --> I{"Periksa Nilai
+Role Akun?"}
+        I -- Admin Kurator --> J["Alihkan ke /admin/dashboard"]
+        I -- Musisi --> K["Alihkan ke /musician/dashboard"]
+        I -- Pengunjung --> L["Alihkan ke /pengunjung/profil"]
+        J --> M(((End)))
+        K --> M
+        L --> M
+    end

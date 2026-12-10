@@ -1,0 +1,13 @@
+flowchart TD
+    subgraph Pengguna["Pengguna Terautentikasi"]
+        A((Start)) --> B["Klik tombol 'Keluar Akun' pada sidebar"]
+    end
+    
+    subgraph Sistem["Sistem SVARA (Server)"]
+        B --> C["Kirim POST request /logout dengan token CSRF"]
+        C --> D["Invalidasi sesi aktif (Auth::logout)"]
+        D --> E["Regenerasi token CSRF & hapus data sesi"]
+        E --> F["Tampilkan notifikasi 'Berhasil keluar dari akun'"]
+        F --> G["Alihkan pengguna ke Beranda Publik (Status: Guest)"]
+        G --> H(((End)))
+    end

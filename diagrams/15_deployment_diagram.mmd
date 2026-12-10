@@ -1,0 +1,44 @@
+graph TB
+    subgraph ClientNode["<<device>> Perangkat Klien (PC / Ponsel Cerdas)"]
+        subgraph BrowserEnv["<<execution environment>> Web Browser (Chrome / Safari / Firefox)"]
+            AplikasiUI["Aplikasi Klien Antarmuka
+(HTML5, Tailwind CSS, Lucide Icons)"]
+            AudioEngine["Svara Audio Player Engine (JS)"]
+        end
+    end
+
+    subgraph AppServerNode["<<device>> Web & Application Server (Laragon Environment)"]
+        subgraph WebServerEnv["<<execution environment>> Apache Web Server 2.4"]
+            Port80["HTTP Port 80 / HTTPS Port 443"]
+        end
+        
+        subgraph PHPEnv["<<execution environment>> PHP 8.2 Runtime + Laravel 12"]
+            CoreApp["Svara Core Web Application
+(MVC Logic & Middleware Security)"]
+            DomPDFLib["DomPDF Engine Component"]
+        end
+        
+        subgraph DiskEnv["<<execution environment>> Local Physical Storage"]
+            AudioFiles["<<artifact>> Berkas Audio (*.mp3)
+storage/app/public/songs/audio/"]
+            CoverFiles["<<artifact>> Berkas Cover (*.jpg, *.png)
+storage/app/public/songs/covers/"]
+            PDFFiles["<<artifact>> Berkas Sertifikat (*.pdf)
+storage/app/public/certificates/"]
+        end
+    end
+
+    subgraph DBServerNode["<<device>> Database Server Node"]
+        subgraph MySQLEnv["<<execution environment>> MySQL Server 8.0"]
+            DBData["<<database>> musik_digital
+(users, songs, transactions, ratings, comments)"]
+            Port3306["TCP/IP Port 3306"]
+        end
+    end
+
+    BrowserEnv -- "HTTP / HTTPS Protocol (Port 80/443)" --> Port80
+    Port80 --> CoreApp
+    CoreApp --> DomPDFLib
+    CoreApp -- "File I/O Stream" --> DiskEnv
+    CoreApp -- "TCP/IP Connection (Port 3306 PDO)" --> Port3306
+    Port3306 --> DBData

@@ -1,0 +1,58 @@
+graph TB
+    subgraph Client["Lapisan Klien (Web Browser)"]
+        UI["Aplikasi Antarmuka Pengguna
+(Blade HTML5 + Tailwind CSS)"]
+        AP["Svara Persistent Audio Player
+(JavaScript Client Engine)"]
+    end
+
+    subgraph Server["Peladen Aplikasi (Laravel 12 / PHP 8.2)"]
+        RM["Routes & Security Middleware
+(EnsureAdmin, EnsureMusician, EnsurePengunjung)"]
+        
+        subgraph Controllers["Lapisan Controller (Logika Bisnis)"]
+        AuthController["Auth\Login & RegisterController"]
+        PublicController["PublicController (Explore, Stream, Rate)"]
+        MusicianController["Musician\Song & TransactionController"]
+        AdminController["Admin\Song, User, & CommentController"]
+        end
+        
+        subgraph Services["Modul Layanan Spesifik"]
+        PDFGen["Certificate Generator Engine
+(barryvdh/laravel-dompdf)"]
+        AudioStream["Audio Byte-Range Streamer
+(HTTP 206 Partial Content)"]
+        end
+        
+        subgraph Models["Lapisan Model (Eloquent ORM)"]
+        M_User["User & MusicianProfile"]
+        M_Song["Song & SongReview"]
+        M_License["LicenseTransaction"]
+        M_Interact["Rating & Comment"]
+        end
+        
+        V_Blade["Lapisan Presentasi
+(Blade Templating Engine)"]
+    end
+
+    subgraph DataStore["Lapisan Penyimpanan Data"]
+        DB[(MySQL 8.0 Server
+Database: musik_digital
+Port: 3306 TCP/IP)]
+        Storage[(Local Storage Disk
+/storage/app/public/
+Audio .mp3, Cover, PDF)]
+    end
+
+    UI -->|HTTP / HTTPS Request| RM
+    AP -->|Stream Request /audio/{id}| RM
+    RM --> Controllers
+    Controllers --> Models
+    Controllers --> Services
+    Controllers --> V_Blade
+    V_Blade -->|HTML Response| UI
+    
+    Models -->|SQL Query via PDO| DB
+    PDFGen -->|Simpan Berkas PDF| Storage
+    AudioStream -->|Baca Aliran MP3| Storage
+    PDFGen -.->|Pustaka Vendor| V_Vendor["vendor/dompdf/dompdf"]

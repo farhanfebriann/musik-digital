@@ -1,0 +1,364 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1900 1300" width="100%" height="100%" style="background-color: #fafbfc; font-family: Helvetica, Arial, sans-serif;">
+<defs>
+  <filter id="shadow" x="-5%" y="-5%" width="115%" height="115%"><feDropShadow dx="2" dy="2" stdDeviation="3" flood-opacity="0.15"/></filter>
+</defs>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M 40 0 L 0 0 0 40" fill="none" stroke="#e5e7eb" stroke-width="1"/></pattern>
+<rect width="100%" height="100%" fill="url(#grid)" />
+<text x="950" y="50" font-size="24" font-weight="bold" text-anchor="middle" fill="#1e293b">ENTITY RELATIONSHIP DIAGRAM (ERD) - NOTASI CHEN</text>
+<text x="950" y="80" font-size="14" text-anchor="middle" fill="#64748b">Platform Musik Digital SVARA (Bebas Garis Bertabrakan / Planar Layout)</text>
+<line x1="385.0" y1="285.0" x2="272" y2="170" stroke="#94a3b8" stroke-width="1.2" />
+<line x1="385.0" y1="285.0" x2="192" y2="230" stroke="#94a3b8" stroke-width="1.2" />
+<line x1="385.0" y1="285.0" x2="182" y2="300" stroke="#94a3b8" stroke-width="1.2" />
+<line x1="385.0" y1="285.0" x2="202" y2="370" stroke="#94a3b8" stroke-width="1.2" />
+<line x1="385.0" y1="285.0" x2="282" y2="410" stroke="#94a3b8" stroke-width="1.2" />
+<line x1="385.0" y1="285.0" x2="372" y2="170" stroke="#94a3b8" stroke-width="1.2" />
+<line x1="385.0" y1="285.0" x2="462" y2="160" stroke="#94a3b8" stroke-width="1.2" />
+<line x1="385.0" y1="285.0" x2="542" y2="190" stroke="#94a3b8" stroke-width="1.2" />
+<line x1="385.0" y1="285.0" x2="582" y2="250" stroke="#94a3b8" stroke-width="1.2" />
+<line x1="385.0" y1="285.0" x2="382" y2="410" stroke="#94a3b8" stroke-width="1.2" />
+<line x1="865.0" y1="445.0" x2="762" y2="330" stroke="#94a3b8" stroke-width="1.2" />
+<line x1="865.0" y1="445.0" x2="852" y2="330" stroke="#94a3b8" stroke-width="1.2" />
+<line x1="865.0" y1="445.0" x2="942" y2="330" stroke="#94a3b8" stroke-width="1.2" />
+<line x1="865.0" y1="445.0" x2="1002" y2="400" stroke="#94a3b8" stroke-width="1.2" />
+<line x1="865.0" y1="445.0" x2="1002" y2="490" stroke="#94a3b8" stroke-width="1.2" />
+<line x1="865.0" y1="445.0" x2="952" y2="540" stroke="#94a3b8" stroke-width="1.2" />
+<line x1="865.0" y1="445.0" x2="872" y2="550" stroke="#94a3b8" stroke-width="1.2" />
+<line x1="865.0" y1="445.0" x2="782" y2="550" stroke="#94a3b8" stroke-width="1.2" />
+<line x1="865.0" y1="445.0" x2="742" y2="500" stroke="#94a3b8" stroke-width="1.2" />
+<line x1="865.0" y1="445.0" x2="742" y2="400" stroke="#94a3b8" stroke-width="1.2" />
+<line x1="1570.0" y1="445.0" x2="1732" y2="370" stroke="#94a3b8" stroke-width="1.2" />
+<line x1="1570.0" y1="445.0" x2="1772" y2="430" stroke="#94a3b8" stroke-width="1.2" />
+<line x1="1570.0" y1="445.0" x2="1772" y2="490" stroke="#94a3b8" stroke-width="1.2" />
+<line x1="1570.0" y1="445.0" x2="1742" y2="550" stroke="#94a3b8" stroke-width="1.2" />
+<line x1="1570.0" y1="445.0" x2="1672" y2="590" stroke="#94a3b8" stroke-width="1.2" />
+<line x1="1570.0" y1="445.0" x2="1582" y2="590" stroke="#94a3b8" stroke-width="1.2" />
+<line x1="1220.0" y1="275.0" x2="1122" y2="180" stroke="#94a3b8" stroke-width="1.2" />
+<line x1="1220.0" y1="275.0" x2="1202" y2="160" stroke="#94a3b8" stroke-width="1.2" />
+<line x1="1220.0" y1="275.0" x2="1292" y2="160" stroke="#94a3b8" stroke-width="1.2" />
+<line x1="1220.0" y1="275.0" x2="1362" y2="200" stroke="#94a3b8" stroke-width="1.2" />
+<line x1="1220.0" y1="635.0" x2="1132" y2="740" stroke="#94a3b8" stroke-width="1.2" />
+<line x1="1220.0" y1="635.0" x2="1212" y2="760" stroke="#94a3b8" stroke-width="1.2" />
+<line x1="1220.0" y1="635.0" x2="1302" y2="760" stroke="#94a3b8" stroke-width="1.2" />
+<line x1="1220.0" y1="635.0" x2="1372" y2="730" stroke="#94a3b8" stroke-width="1.2" />
+<line x1="575.0" y1="847.5" x2="422" y2="770" stroke="#94a3b8" stroke-width="1.2" />
+<line x1="575.0" y1="847.5" x2="502" y2="750" stroke="#94a3b8" stroke-width="1.2" />
+<line x1="575.0" y1="847.5" x2="602" y2="750" stroke="#94a3b8" stroke-width="1.2" />
+<line x1="575.0" y1="847.5" x2="412" y2="910" stroke="#94a3b8" stroke-width="1.2" />
+<line x1="575.0" y1="847.5" x2="482" y2="950" stroke="#94a3b8" stroke-width="1.2" />
+<line x1="575.0" y1="847.5" x2="572" y2="960" stroke="#94a3b8" stroke-width="1.2" />
+<line x1="575.0" y1="847.5" x2="662" y2="950" stroke="#94a3b8" stroke-width="1.2" />
+<line x1="575.0" y1="847.5" x2="732" y2="920" stroke="#94a3b8" stroke-width="1.2" />
+<line x1="575.0" y1="847.5" x2="772" y2="870" stroke="#94a3b8" stroke-width="1.2" />
+<line x1="575.0" y1="847.5" x2="772" y2="810" stroke="#94a3b8" stroke-width="1.2" />
+<line x1="575.0" y1="847.5" x2="552" y2="1020" stroke="#94a3b8" stroke-width="1.2" />
+<line x1="575.0" y1="847.5" x2="652" y2="1020" stroke="#94a3b8" stroke-width="1.2" />
+<line x1="575.0" y1="847.5" x2="742" y2="990" stroke="#94a3b8" stroke-width="1.2" />
+<line x1="205.0" y1="1075.0" x2="92" y2="1010" stroke="#94a3b8" stroke-width="1.2" />
+<line x1="205.0" y1="1075.0" x2="82" y2="1080" stroke="#94a3b8" stroke-width="1.2" />
+<line x1="205.0" y1="1075.0" x2="92" y2="1150" stroke="#94a3b8" stroke-width="1.2" />
+<line x1="205.0" y1="1075.0" x2="142" y2="1200" stroke="#94a3b8" stroke-width="1.2" />
+<line x1="205.0" y1="1075.0" x2="232" y2="1200" stroke="#94a3b8" stroke-width="1.2" />
+<line x1="205.0" y1="1075.0" x2="312" y2="1180" stroke="#94a3b8" stroke-width="1.2" />
+<line x1="385.0" y1="285.0" x2="630.0" y2="350.0" stroke="#334155" stroke-width="2" />
+<rect x="473.0" y="291.0" width="20" height="18" fill="#ffffff" rx="3" stroke="#cbd5e1" stroke-width="1"/>
+<text x="483.0" y="304.0" font-size="12" font-weight="bold" fill="#0f172a" text-anchor="middle">1</text>
+<line x1="630.0" y1="350.0" x2="865.0" y2="445.0" stroke="#334155" stroke-width="2" />
+<rect x="761.0" y="387.0" width="20" height="18" fill="#ffffff" rx="3" stroke="#cbd5e1" stroke-width="1"/>
+<text x="771.0" y="400.0" font-size="12" font-weight="bold" fill="#0f172a" text-anchor="middle">M</text>
+<line x1="385.0" y1="285.0" x2="390.0" y2="580.0" stroke="#334155" stroke-width="2" />
+<rect x="377.0" y="383.0" width="20" height="18" fill="#ffffff" rx="3" stroke="#cbd5e1" stroke-width="1"/>
+<text x="387.0" y="396.0" font-size="12" font-weight="bold" fill="#0f172a" text-anchor="middle">1</text>
+<line x1="390.0" y1="580.0" x2="575.0" y2="847.5" stroke="#334155" stroke-width="2" />
+<rect x="491.0" y="720.5" width="20" height="18" fill="#ffffff" rx="3" stroke="#cbd5e1" stroke-width="1"/>
+<text x="501.0" y="733.5" font-size="12" font-weight="bold" fill="#0f172a" text-anchor="middle">M</text>
+<line x1="865.0" y1="445.0" x2="715.0" y2="670.0" stroke="#334155" stroke-width="2" />
+<rect x="795.0" y="515.0" width="20" height="18" fill="#ffffff" rx="3" stroke="#cbd5e1" stroke-width="1"/>
+<text x="805.0" y="528.0" font-size="12" font-weight="bold" fill="#0f172a" text-anchor="middle">1</text>
+<line x1="715.0" y1="670.0" x2="575.0" y2="847.5" stroke="#334155" stroke-width="2" />
+<rect x="621.0" y="756.5" width="20" height="18" fill="#ffffff" rx="3" stroke="#cbd5e1" stroke-width="1"/>
+<text x="631.0" y="769.5" font-size="12" font-weight="bold" fill="#0f172a" text-anchor="middle">1</text>
+<line x1="205.0" y1="1075.0" x2="330.0" y2="970.0" stroke="#334155" stroke-width="2" />
+<rect x="245.0" y="1013.0" width="20" height="18" fill="#ffffff" rx="3" stroke="#cbd5e1" stroke-width="1"/>
+<text x="255.0" y="1026.0" font-size="12" font-weight="bold" fill="#0f172a" text-anchor="middle">1</text>
+<line x1="330.0" y1="970.0" x2="575.0" y2="847.5" stroke="#334155" stroke-width="2" />
+<rect x="467.0" y="876.5" width="20" height="18" fill="#ffffff" rx="3" stroke="#cbd5e1" stroke-width="1"/>
+<text x="477.0" y="889.5" font-size="12" font-weight="bold" fill="#0f172a" text-anchor="middle">M</text>
+<line x1="865.0" y1="445.0" x2="1045.0" y2="347.5" stroke="#334155" stroke-width="2" />
+<rect x="927.0" y="386.0" width="20" height="18" fill="#ffffff" rx="3" stroke="#cbd5e1" stroke-width="1"/>
+<text x="937.0" y="399.0" font-size="12" font-weight="bold" fill="#0f172a" text-anchor="middle">1</text>
+<line x1="1045.0" y1="347.5" x2="1220.0" y2="275.0" stroke="#334155" stroke-width="2" />
+<rect x="1140.0" y="284.0" width="20" height="18" fill="#ffffff" rx="3" stroke="#cbd5e1" stroke-width="1"/>
+<text x="1150.0" y="297.0" font-size="12" font-weight="bold" fill="#0f172a" text-anchor="middle">M</text>
+<line x1="865.0" y1="445.0" x2="1050.0" y2="557.5" stroke="#334155" stroke-width="2" />
+<rect x="929.0" y="470.0" width="20" height="18" fill="#ffffff" rx="3" stroke="#cbd5e1" stroke-width="1"/>
+<text x="939.0" y="483.0" font-size="12" font-weight="bold" fill="#0f172a" text-anchor="middle">1</text>
+<line x1="1050.0" y1="557.5" x2="1220.0" y2="635.0" stroke="#334155" stroke-width="2" />
+<rect x="1142.0" y="584.0" width="20" height="18" fill="#ffffff" rx="3" stroke="#cbd5e1" stroke-width="1"/>
+<text x="1152.0" y="597.0" font-size="12" font-weight="bold" fill="#0f172a" text-anchor="middle">M</text>
+<line x1="1220.0" y1="275.0" x2="1405.0" y2="347.5" stroke="#334155" stroke-width="2" />
+<rect x="1284.0" y="284.0" width="20" height="18" fill="#ffffff" rx="3" stroke="#cbd5e1" stroke-width="1"/>
+<text x="1294.0" y="297.0" font-size="12" font-weight="bold" fill="#0f172a" text-anchor="middle">M</text>
+<line x1="1405.0" y1="347.5" x2="1570.0" y2="445.0" stroke="#334155" stroke-width="2" />
+<rect x="1494.0" y="386.0" width="20" height="18" fill="#ffffff" rx="3" stroke="#cbd5e1" stroke-width="1"/>
+<text x="1504.0" y="399.0" font-size="12" font-weight="bold" fill="#0f172a" text-anchor="middle">1</text>
+<line x1="1220.0" y1="635.0" x2="1400.0" y2="557.5" stroke="#334155" stroke-width="2" />
+<rect x="1282.0" y="584.0" width="20" height="18" fill="#ffffff" rx="3" stroke="#cbd5e1" stroke-width="1"/>
+<text x="1292.0" y="597.0" font-size="12" font-weight="bold" fill="#0f172a" text-anchor="middle">M</text>
+<line x1="1400.0" y1="557.5" x2="1570.0" y2="445.0" stroke="#334155" stroke-width="2" />
+<rect x="1492.0" y="470.0" width="20" height="18" fill="#ffffff" rx="3" stroke="#cbd5e1" stroke-width="1"/>
+<text x="1502.0" y="483.0" font-size="12" font-weight="bold" fill="#0f172a" text-anchor="middle">1</text>
+<g transform="translate(220, 150)">
+<ellipse cx="52" cy="20" rx="52" ry="20" fill="#f3e8ff" stroke="#9333ea" stroke-width="1.8" filter="url(#shadow)"/>
+<text x="52" y="24" font-size="11" font-weight="bold" text-decoration="underline" text-anchor="middle" fill="#581c87">musisi_id</text>
+</g>
+<g transform="translate(140, 210)">
+<ellipse cx="52" cy="20" rx="52" ry="20" fill="#ffffff" stroke="#64748b" stroke-width="1.2" filter="url(#shadow)"/>
+<text x="52" y="24" font-size="11" text-anchor="middle" fill="#334155">name</text>
+</g>
+<g transform="translate(130, 280)">
+<ellipse cx="52" cy="20" rx="52" ry="20" fill="#ffffff" stroke="#64748b" stroke-width="1.2" filter="url(#shadow)"/>
+<text x="52" y="24" font-size="11" text-anchor="middle" fill="#334155">stage_name</text>
+</g>
+<g transform="translate(150, 350)">
+<ellipse cx="52" cy="20" rx="52" ry="20" fill="#ffffff" stroke="#64748b" stroke-width="1.2" filter="url(#shadow)"/>
+<text x="52" y="24" font-size="11" text-anchor="middle" fill="#334155">username</text>
+</g>
+<g transform="translate(230, 390)">
+<ellipse cx="52" cy="20" rx="52" ry="20" fill="#ffffff" stroke="#64748b" stroke-width="1.2" filter="url(#shadow)"/>
+<text x="52" y="24" font-size="11" text-anchor="middle" fill="#334155">email</text>
+</g>
+<g transform="translate(320, 150)">
+<ellipse cx="52" cy="20" rx="52" ry="20" fill="#ffffff" stroke="#64748b" stroke-width="1.2" filter="url(#shadow)"/>
+<text x="52" y="24" font-size="11" text-anchor="middle" fill="#334155">password</text>
+</g>
+<g transform="translate(410, 140)">
+<ellipse cx="52" cy="20" rx="52" ry="20" fill="#ffffff" stroke="#64748b" stroke-width="1.2" filter="url(#shadow)"/>
+<text x="52" y="24" font-size="11" text-anchor="middle" fill="#334155">bio</text>
+</g>
+<g transform="translate(490, 170)">
+<ellipse cx="52" cy="20" rx="52" ry="20" fill="#ffffff" stroke="#64748b" stroke-width="1.2" filter="url(#shadow)"/>
+<text x="52" y="24" font-size="11" text-anchor="middle" fill="#334155">contact_number</text>
+</g>
+<g transform="translate(530, 230)">
+<ellipse cx="52" cy="20" rx="52" ry="20" fill="#ffffff" stroke="#64748b" stroke-width="1.2" filter="url(#shadow)"/>
+<text x="52" y="24" font-size="11" text-anchor="middle" fill="#334155">social_links</text>
+</g>
+<g transform="translate(330, 390)">
+<ellipse cx="52" cy="20" rx="52" ry="20" fill="#ffffff" stroke="#64748b" stroke-width="1.2" filter="url(#shadow)"/>
+<text x="52" y="24" font-size="11" text-anchor="middle" fill="#334155">avatar</text>
+</g>
+<g transform="translate(710, 310)">
+<ellipse cx="52" cy="20" rx="52" ry="20" fill="#f3e8ff" stroke="#9333ea" stroke-width="1.8" filter="url(#shadow)"/>
+<text x="52" y="24" font-size="11" font-weight="bold" text-decoration="underline" text-anchor="middle" fill="#581c87">song_id</text>
+</g>
+<g transform="translate(800, 310)">
+<ellipse cx="52" cy="20" rx="52" ry="20" fill="#ffffff" stroke="#64748b" stroke-width="1.2" filter="url(#shadow)"/>
+<text x="52" y="24" font-size="11" font-weight="bold" text-anchor="middle" fill="#0369a1">musisi_id (FK)</text>
+</g>
+<g transform="translate(890, 310)">
+<ellipse cx="52" cy="20" rx="52" ry="20" fill="#ffffff" stroke="#64748b" stroke-width="1.2" filter="url(#shadow)"/>
+<text x="52" y="24" font-size="11" text-anchor="middle" fill="#334155">title</text>
+</g>
+<g transform="translate(950, 380)">
+<ellipse cx="52" cy="20" rx="52" ry="20" fill="#ffffff" stroke="#64748b" stroke-width="1.2" filter="url(#shadow)"/>
+<text x="52" y="24" font-size="11" text-anchor="middle" fill="#334155">genre</text>
+</g>
+<g transform="translate(950, 470)">
+<ellipse cx="52" cy="20" rx="52" ry="20" fill="#ffffff" stroke="#64748b" stroke-width="1.2" filter="url(#shadow)"/>
+<text x="52" y="24" font-size="11" text-anchor="middle" fill="#334155">duration</text>
+</g>
+<g transform="translate(900, 520)">
+<ellipse cx="52" cy="20" rx="52" ry="20" fill="#ffffff" stroke="#64748b" stroke-width="1.2" filter="url(#shadow)"/>
+<text x="52" y="24" font-size="11" text-anchor="middle" fill="#334155">release_year</text>
+</g>
+<g transform="translate(820, 530)">
+<ellipse cx="52" cy="20" rx="52" ry="20" fill="#ffffff" stroke="#64748b" stroke-width="1.2" filter="url(#shadow)"/>
+<text x="52" y="24" font-size="11" text-anchor="middle" fill="#334155">audio_path</text>
+</g>
+<g transform="translate(730, 530)">
+<ellipse cx="52" cy="20" rx="52" ry="20" fill="#ffffff" stroke="#64748b" stroke-width="1.2" filter="url(#shadow)"/>
+<text x="52" y="24" font-size="11" text-anchor="middle" fill="#334155">cover_path</text>
+</g>
+<g transform="translate(690, 480)">
+<ellipse cx="52" cy="20" rx="52" ry="20" fill="#ffffff" stroke="#64748b" stroke-width="1.2" filter="url(#shadow)"/>
+<text x="52" y="24" font-size="11" text-anchor="middle" fill="#334155">plays_count</text>
+</g>
+<g transform="translate(690, 380)">
+<ellipse cx="52" cy="20" rx="52" ry="20" fill="#ffffff" stroke="#64748b" stroke-width="1.2" filter="url(#shadow)"/>
+<text x="52" y="24" font-size="11" text-anchor="middle" fill="#334155">song_status</text>
+</g>
+<g transform="translate(1680, 350)">
+<ellipse cx="52" cy="20" rx="52" ry="20" fill="#f3e8ff" stroke="#9333ea" stroke-width="1.8" filter="url(#shadow)"/>
+<text x="52" y="24" font-size="11" font-weight="bold" text-decoration="underline" text-anchor="middle" fill="#581c87">pendengar_id</text>
+</g>
+<g transform="translate(1720, 410)">
+<ellipse cx="52" cy="20" rx="52" ry="20" fill="#ffffff" stroke="#64748b" stroke-width="1.2" filter="url(#shadow)"/>
+<text x="52" y="24" font-size="11" text-anchor="middle" fill="#334155">name</text>
+</g>
+<g transform="translate(1720, 470)">
+<ellipse cx="52" cy="20" rx="52" ry="20" fill="#ffffff" stroke="#64748b" stroke-width="1.2" filter="url(#shadow)"/>
+<text x="52" y="24" font-size="11" text-anchor="middle" fill="#334155">username</text>
+</g>
+<g transform="translate(1690, 530)">
+<ellipse cx="52" cy="20" rx="52" ry="20" fill="#ffffff" stroke="#64748b" stroke-width="1.2" filter="url(#shadow)"/>
+<text x="52" y="24" font-size="11" text-anchor="middle" fill="#334155">email</text>
+</g>
+<g transform="translate(1620, 570)">
+<ellipse cx="52" cy="20" rx="52" ry="20" fill="#ffffff" stroke="#64748b" stroke-width="1.2" filter="url(#shadow)"/>
+<text x="52" y="24" font-size="11" text-anchor="middle" fill="#334155">password</text>
+</g>
+<g transform="translate(1530, 570)">
+<ellipse cx="52" cy="20" rx="52" ry="20" fill="#ffffff" stroke="#64748b" stroke-width="1.2" filter="url(#shadow)"/>
+<text x="52" y="24" font-size="11" text-anchor="middle" fill="#334155">avatar</text>
+</g>
+<g transform="translate(1070, 160)">
+<ellipse cx="52" cy="20" rx="52" ry="20" fill="#f3e8ff" stroke="#9333ea" stroke-width="1.8" filter="url(#shadow)"/>
+<text x="52" y="24" font-size="11" font-weight="bold" text-decoration="underline" text-anchor="middle" fill="#581c87">rating_id</text>
+</g>
+<g transform="translate(1150, 140)">
+<ellipse cx="52" cy="20" rx="52" ry="20" fill="#ffffff" stroke="#64748b" stroke-width="1.2" filter="url(#shadow)"/>
+<text x="52" y="24" font-size="11" font-weight="bold" text-anchor="middle" fill="#0369a1">song_id (FK)</text>
+</g>
+<g transform="translate(1240, 140)">
+<ellipse cx="52" cy="20" rx="52" ry="20" fill="#ffffff" stroke="#64748b" stroke-width="1.2" filter="url(#shadow)"/>
+<text x="52" y="24" font-size="11" font-weight="bold" text-anchor="middle" fill="#0369a1">pendengar_id (FK)</text>
+</g>
+<g transform="translate(1310, 180)">
+<ellipse cx="52" cy="20" rx="52" ry="20" fill="#ffffff" stroke="#64748b" stroke-width="1.2" filter="url(#shadow)"/>
+<text x="52" y="24" font-size="11" text-anchor="middle" fill="#334155">score</text>
+</g>
+<g transform="translate(1080, 720)">
+<ellipse cx="52" cy="20" rx="52" ry="20" fill="#f3e8ff" stroke="#9333ea" stroke-width="1.8" filter="url(#shadow)"/>
+<text x="52" y="24" font-size="11" font-weight="bold" text-decoration="underline" text-anchor="middle" fill="#581c87">comment_id</text>
+</g>
+<g transform="translate(1160, 740)">
+<ellipse cx="52" cy="20" rx="52" ry="20" fill="#ffffff" stroke="#64748b" stroke-width="1.2" filter="url(#shadow)"/>
+<text x="52" y="24" font-size="11" font-weight="bold" text-anchor="middle" fill="#0369a1">song_id (FK)</text>
+</g>
+<g transform="translate(1250, 740)">
+<ellipse cx="52" cy="20" rx="52" ry="20" fill="#ffffff" stroke="#64748b" stroke-width="1.2" filter="url(#shadow)"/>
+<text x="52" y="24" font-size="11" font-weight="bold" text-anchor="middle" fill="#0369a1">pendengar_id (FK)</text>
+</g>
+<g transform="translate(1320, 710)">
+<ellipse cx="52" cy="20" rx="52" ry="20" fill="#ffffff" stroke="#64748b" stroke-width="1.2" filter="url(#shadow)"/>
+<text x="52" y="24" font-size="11" text-anchor="middle" fill="#334155">content</text>
+</g>
+<g transform="translate(370, 750)">
+<ellipse cx="52" cy="20" rx="52" ry="20" fill="#f3e8ff" stroke="#9333ea" stroke-width="1.8" filter="url(#shadow)"/>
+<text x="52" y="24" font-size="11" font-weight="bold" text-decoration="underline" text-anchor="middle" fill="#581c87">license_id</text>
+</g>
+<g transform="translate(450, 730)">
+<ellipse cx="52" cy="20" rx="52" ry="20" fill="#ffffff" stroke="#64748b" stroke-width="1.2" filter="url(#shadow)"/>
+<text x="52" y="24" font-size="11" text-anchor="middle" fill="#334155">transaction_number</text>
+</g>
+<g transform="translate(550, 730)">
+<ellipse cx="52" cy="20" rx="52" ry="20" fill="#ffffff" stroke="#64748b" stroke-width="1.2" filter="url(#shadow)"/>
+<text x="52" y="24" font-size="11" font-weight="bold" text-anchor="middle" fill="#0369a1">song_id (FK)</text>
+</g>
+<g transform="translate(360, 890)">
+<ellipse cx="52" cy="20" rx="52" ry="20" fill="#ffffff" stroke="#64748b" stroke-width="1.2" filter="url(#shadow)"/>
+<text x="52" y="24" font-size="11" font-weight="bold" text-anchor="middle" fill="#0369a1">musisi_id (FK)</text>
+</g>
+<g transform="translate(430, 930)">
+<ellipse cx="52" cy="20" rx="52" ry="20" fill="#ffffff" stroke="#64748b" stroke-width="1.2" filter="url(#shadow)"/>
+<text x="52" y="24" font-size="11" font-weight="bold" text-anchor="middle" fill="#0369a1">admin_id (FK)</text>
+</g>
+<g transform="translate(520, 940)">
+<ellipse cx="52" cy="20" rx="52" ry="20" fill="#ffffff" stroke="#64748b" stroke-width="1.2" filter="url(#shadow)"/>
+<text x="52" y="24" font-size="11" text-anchor="middle" fill="#334155">agreement_type</text>
+</g>
+<g transform="translate(610, 930)">
+<ellipse cx="52" cy="20" rx="52" ry="20" fill="#ffffff" stroke="#64748b" stroke-width="1.2" filter="url(#shadow)"/>
+<text x="52" y="24" font-size="11" text-anchor="middle" fill="#334155">license_status</text>
+</g>
+<g transform="translate(680, 900)">
+<ellipse cx="52" cy="20" rx="52" ry="20" fill="#ffffff" stroke="#64748b" stroke-width="1.2" filter="url(#shadow)"/>
+<text x="52" y="24" font-size="11" text-anchor="middle" fill="#334155">admin_notes</text>
+</g>
+<g transform="translate(720, 850)">
+<ellipse cx="52" cy="20" rx="52" ry="20" fill="#ffffff" stroke="#64748b" stroke-width="1.2" filter="url(#shadow)"/>
+<text x="52" y="24" font-size="11" text-anchor="middle" fill="#334155">certificate_number</text>
+</g>
+<g transform="translate(720, 790)">
+<ellipse cx="52" cy="20" rx="52" ry="20" fill="#ffffff" stroke="#64748b" stroke-width="1.2" filter="url(#shadow)"/>
+<text x="52" y="24" font-size="11" text-anchor="middle" fill="#334155">certificate_pdf_path</text>
+</g>
+<g transform="translate(500, 1000)">
+<ellipse cx="52" cy="20" rx="52" ry="20" fill="#ffffff" stroke="#64748b" stroke-width="1.2" filter="url(#shadow)"/>
+<text x="52" y="24" font-size="11" text-anchor="middle" fill="#334155">agreed_at</text>
+</g>
+<g transform="translate(600, 1000)">
+<ellipse cx="52" cy="20" rx="52" ry="20" fill="#ffffff" stroke="#64748b" stroke-width="1.2" filter="url(#shadow)"/>
+<text x="52" y="24" font-size="11" text-anchor="middle" fill="#334155">reviewed_at</text>
+</g>
+<g transform="translate(690, 970)">
+<ellipse cx="52" cy="20" rx="52" ry="20" fill="#ffffff" stroke="#64748b" stroke-width="1.2" filter="url(#shadow)"/>
+<text x="52" y="24" font-size="11" text-anchor="middle" fill="#334155">issued_at</text>
+</g>
+<g transform="translate(40, 990)">
+<ellipse cx="52" cy="20" rx="52" ry="20" fill="#f3e8ff" stroke="#9333ea" stroke-width="1.8" filter="url(#shadow)"/>
+<text x="52" y="24" font-size="11" font-weight="bold" text-decoration="underline" text-anchor="middle" fill="#581c87">admin_id</text>
+</g>
+<g transform="translate(30, 1060)">
+<ellipse cx="52" cy="20" rx="52" ry="20" fill="#ffffff" stroke="#64748b" stroke-width="1.2" filter="url(#shadow)"/>
+<text x="52" y="24" font-size="11" text-anchor="middle" fill="#334155">name</text>
+</g>
+<g transform="translate(40, 1130)">
+<ellipse cx="52" cy="20" rx="52" ry="20" fill="#ffffff" stroke="#64748b" stroke-width="1.2" filter="url(#shadow)"/>
+<text x="52" y="24" font-size="11" text-anchor="middle" fill="#334155">username</text>
+</g>
+<g transform="translate(90, 1180)">
+<ellipse cx="52" cy="20" rx="52" ry="20" fill="#ffffff" stroke="#64748b" stroke-width="1.2" filter="url(#shadow)"/>
+<text x="52" y="24" font-size="11" text-anchor="middle" fill="#334155">email</text>
+</g>
+<g transform="translate(180, 1180)">
+<ellipse cx="52" cy="20" rx="52" ry="20" fill="#ffffff" stroke="#64748b" stroke-width="1.2" filter="url(#shadow)"/>
+<text x="52" y="24" font-size="11" text-anchor="middle" fill="#334155">password</text>
+</g>
+<g transform="translate(260, 1160)">
+<ellipse cx="52" cy="20" rx="52" ry="20" fill="#ffffff" stroke="#64748b" stroke-width="1.2" filter="url(#shadow)"/>
+<text x="52" y="24" font-size="11" text-anchor="middle" fill="#334155">avatar</text>
+</g>
+<polygon points="630.0,320 680,350.0 630.0,380 580,350.0" fill="#fef3c7" stroke="#d97706" stroke-width="2" filter="url(#shadow)"/>
+<text x="630.0" y="354.0" font-size="11" font-weight="bold" text-anchor="middle" fill="#92400e">mengunggah</text>
+<polygon points="390.0,550 440,580.0 390.0,610 340,580.0" fill="#fef3c7" stroke="#d97706" stroke-width="2" filter="url(#shadow)"/>
+<text x="390.0" y="584.0" font-size="11" font-weight="bold" text-anchor="middle" fill="#92400e">mengajukan</text>
+<polygon points="715.0,640 760,670.0 715.0,700 670,670.0" fill="#fef3c7" stroke="#d97706" stroke-width="2" filter="url(#shadow)"/>
+<text x="715.0" y="674.0" font-size="11" font-weight="bold" text-anchor="middle" fill="#92400e">dilisensi</text>
+<polygon points="330.0,940 380,970.0 330.0,1000 280,970.0" fill="#fef3c7" stroke="#d97706" stroke-width="2" filter="url(#shadow)"/>
+<text x="330.0" y="974.0" font-size="11" font-weight="bold" text-anchor="middle" fill="#92400e">mengaudit</text>
+<polygon points="1045.0,320 1090,347.5 1045.0,375 1000,347.5" fill="#fef3c7" stroke="#d97706" stroke-width="2" filter="url(#shadow)"/>
+<text x="1045.0" y="351.5" font-size="11" font-weight="bold" text-anchor="middle" fill="#92400e">dinilai</text>
+<polygon points="1050.0,530 1100,557.5 1050.0,585 1000,557.5" fill="#fef3c7" stroke="#d97706" stroke-width="2" filter="url(#shadow)"/>
+<text x="1050.0" y="561.5" font-size="11" font-weight="bold" text-anchor="middle" fill="#92400e">dikomentari</text>
+<polygon points="1405.0,320 1450,347.5 1405.0,375 1360,347.5" fill="#fef3c7" stroke="#d97706" stroke-width="2" filter="url(#shadow)"/>
+<text x="1405.0" y="351.5" font-size="11" font-weight="bold" text-anchor="middle" fill="#92400e">menilai</text>
+<polygon points="1400.0,530 1450,557.5 1400.0,585 1350,557.5" fill="#fef3c7" stroke="#d97706" stroke-width="2" filter="url(#shadow)"/>
+<text x="1400.0" y="561.5" font-size="11" font-weight="bold" text-anchor="middle" fill="#92400e">berkomentar</text>
+<rect x="320" y="260" width="130" height="50" fill="#d5e8d4" stroke="#82b366" stroke-width="2.5" rx="4" filter="url(#shadow)"/>
+<text x="385.0" y="290.0" font-size="13" font-weight="bold" text-anchor="middle" fill="#0f172a">MUSISI</text>
+<rect x="800" y="420" width="130" height="50" fill="#dae8fc" stroke="#6c8ebf" stroke-width="2.5" rx="4" filter="url(#shadow)"/>
+<text x="865.0" y="450.0" font-size="13" font-weight="bold" text-anchor="middle" fill="#0f172a">SONGS</text>
+<rect x="1500" y="420" width="140" height="50" fill="#ffe6cc" stroke="#d79b00" stroke-width="2.5" rx="4" filter="url(#shadow)"/>
+<text x="1570.0" y="450.0" font-size="13" font-weight="bold" text-anchor="middle" fill="#0f172a">PENDENGAR</text>
+<rect x="1160" y="250" width="120" height="50" fill="#fff2cc" stroke="#d6b656" stroke-width="2.5" rx="4" filter="url(#shadow)"/>
+<text x="1220.0" y="280.0" font-size="13" font-weight="bold" text-anchor="middle" fill="#0f172a">RATINGS</text>
+<rect x="1160" y="610" width="120" height="50" fill="#fff2cc" stroke="#d6b656" stroke-width="2.5" rx="4" filter="url(#shadow)"/>
+<text x="1220.0" y="640.0" font-size="13" font-weight="bold" text-anchor="middle" fill="#0f172a">COMMENTS</text>
+<rect x="480" y="820" width="190" height="55" fill="#e1d5e7" stroke="#9673a6" stroke-width="2.5" rx="4" filter="url(#shadow)"/>
+<text x="575.0" y="852.5" font-size="13" font-weight="bold" text-anchor="middle" fill="#0f172a">LICENSE_TRANSACTIONS</text>
+<rect x="140" y="1050" width="130" height="50" fill="#f8cecc" stroke="#b85450" stroke-width="2.5" rx="4" filter="url(#shadow)"/>
+<text x="205.0" y="1080.0" font-size="13" font-weight="bold" text-anchor="middle" fill="#0f172a">ADMIN</text>
+<g transform="translate(1450, 1050)">
+<rect width="380" height="170" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" rx="8" filter="url(#shadow)"/>
+<text x="20" y="30" font-size="14" font-weight="bold" fill="#0f172a">Keterangan Notasi Chen:</text>
+<rect x="25" y="45" width="40" height="20" fill="#d5e8d4" stroke="#82b366" stroke-width="1.5" rx="2"/>
+<text x="75" y="60" font-size="12" fill="#334155">Persegi Panjang : Entitas Utama</text>
+<polygon points="45,75 65,85 45,95 25,85" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+<text x="75" y="90" font-size="12" fill="#334155">Belah Ketupat : Relasi Antar-Entitas</text>
+<ellipse cx="45" cy="115" rx="22" ry="10" fill="#ffffff" stroke="#64748b" stroke-width="1.2"/>
+<text x="75" y="120" font-size="12" fill="#334155">Oval : Atribut Biasa</text>
+<ellipse cx="45" cy="145" rx="22" ry="10" fill="#f3e8ff" stroke="#9333ea" stroke-width="1.5"/>
+<text x="75" y="150" font-size="12" fill="#581c87"><u>Oval Bergaris Bawah</u> : Primary Key (PK)</text>
+</g>
+</svg>

@@ -1,0 +1,23 @@
+flowchart TD
+    subgraph Admin["Admin Kurator"]
+        A((Start)) --> B["Buka menu 'Moderasi Komentar' (/admin/comments)"]
+        D["Evaluasi isi teks komentar terhadap ujaran kebencian / spam"]
+        E{"Tindakan
+Moderasi?"}
+        F1["Klik tombol 'Sembunyikan / Toggle Persetujuan'"]
+        F2["Klik tombol 'Hapus Komentar'"]
+    end
+    
+    subgraph Sistem["Sistem SVARA (Server)"]
+        B --> C["Ambil seluruh rekaman komentar beserta relasi user & lagu"]
+        C --> D --> E
+        E -- Toggle Status --> F1
+        F1 --> G1["Perbarui kolom is_approved (0 atau 1) pada tabel comments"]
+        G1 --> H1["Perbarui visibilitas komentar pada halaman detail lagu"]
+        H1 --> I1(((End)))
+        
+        E -- Hapus Permanen --> F2
+        F2 --> G2["Hapus baris data terpilih dari tabel comments"]
+        G2 --> H2["Tampilkan notifikasi 'Komentar berhasil dihapus'"]
+        H2 --> I2(((End)))
+    end

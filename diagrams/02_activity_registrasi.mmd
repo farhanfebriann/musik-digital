@@ -1,0 +1,22 @@
+flowchart TD
+    subgraph Pengguna["Pengguna Publik"]
+        A((Start)) --> B["Buka halaman /register"]
+        D["Pilih role & isi formulir pendaftaran"]
+        E["Centang persetujuan syarat ketentuan"]
+        F["Klik tombol 'Daftar'"]
+        H["Periksa pesan galat & perbaiki data"]
+    end
+    
+    subgraph Sistem["Sistem SVARA (Server)"]
+        B --> C["Tampilkan form registrasi multi-role"]
+        C --> D
+        D --> E --> F
+        F --> G{"Validasi Data
+(Unik & Format)?"}
+        G -- Tidak --> H
+        H --> F
+        G -- Ya --> I["Hash password dengan Bcrypt (12 rounds)"]
+        I --> J["Simpan rekaman ke tabel users & inisialisasi profil"]
+        J --> K["Tampilkan notifikasi sukses & alihkan ke /login"]
+        K --> L(((End)))
+    end

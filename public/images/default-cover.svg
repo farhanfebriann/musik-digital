@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8B5CF6"/>
+      <stop offset="50%" stop-color="#4C1D95"/>
+      <stop offset="100%" stop-color="#0B0B12"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#grad)"/>
+  <circle cx="200" cy="200" r="120" fill="none" stroke="#22D3EE" stroke-width="4" stroke-opacity="0.4"/>
+  <circle cx="200" cy="200" r="80" fill="#12121C" stroke="#8B5CF6" stroke-width="6"/>
+  <polygon points="190,175 220,200 190,225" fill="#22D3EE"/>
+  <text x="200" y="340" font-family="system-ui, sans-serif" font-size="22" font-weight="bold" fill="#F8FAFC" text-anchor="middle">SVARA MUSIC</text>
+  <text x="200" y="365" font-family="system-ui, sans-serif" font-size="14" fill="#A1A1B5" text-anchor="middle">Digital Sound</text>
+</svg>

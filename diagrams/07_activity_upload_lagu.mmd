@@ -1,0 +1,25 @@
+flowchart TD
+    subgraph Musisi["Musisi Terautentikasi"]
+        A((Start)) --> B["Buka menu 'Ajukan Karya Baru' di studio"]
+        D["Isi metadata: judul, genre, tahun, lirik, & deskripsi"]
+        E["Unggah berkas audio MP3 & gambar cover"]
+        F["Pilih tipe lisensi & centang klausul integritas hak cipta"]
+        G["Klik tombol 'Ajukan Lagu & Catat Lisensi'"]
+        I["Terima pesan galat validasi & perbaiki berkas / form"]
+        N["Lihat karya pada daftar 'Karya Saya' (Status: Kurasi)"]
+    end
+    
+    subgraph Sistem["Sistem SVARA (Server)"]
+        B --> C["Tampilkan form pengajuan lagu & klausul lisensi"]
+        C --> D --> E --> F --> G
+        G --> H{"Validasi Berkas
+(MP3, <=50MB, Cover<=5MB)?"}
+        H -- Tidak Valid --> I
+        I --> G
+        H -- Valid --> J["Simpan file MP3 ke storage/app/public/songs/audio/"]
+        J --> K["Simpan file cover ke storage/app/public/songs/covers/"]
+        K --> L["Simpan data ke tabel songs dengan status 'pending_review'"]
+        L --> M["Bentuk nomor TRX unik & catat ke license_transactions (status: submitted)"]
+        M --> N
+        N --> O(((End)))
+    end
